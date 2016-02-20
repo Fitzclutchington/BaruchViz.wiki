@@ -10,7 +10,7 @@ Before Running Scripts
 Initial spreadsheets are necessary to run these scripts. Listed below are the formats for each
 input spreadsheet.
 
-1. `Enrollment_status.py`
+#### `Enrollment_status.py`
 
 This script requires a csv file with the name baruch_enrollment_status.csv and the following columns:
   * IRHeadcountSUM
@@ -51,7 +51,7 @@ This script generates 2 spreadsheets with the following columns:
     * UG SEEK/CD Re-admits
     * UG Senior Citizens
 
-2. `school_csv_static.py`
+#### `school_csv_static.py`
 
 This script calculates the enrollment differences between the current semester and the semester last year
 and generates a spreadsheet that aggregates this data by major, school, and count type. The script is currently
