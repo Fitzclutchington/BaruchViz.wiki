@@ -7,6 +7,15 @@ into csv files that are used to generate charts in iDashboard's visualization so
 Before Running Scripts
 -----------------------
 
+###Necessary Packages
+
+These scripts require the following dependencies:
+
+  * numpy
+  * pandas
+
+### Input Requirements
+
 Initial spreadsheets are necessary to run these scripts. Listed below are the formats for each
 input spreadsheet.
 
